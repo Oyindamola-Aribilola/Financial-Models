@@ -1,12 +1,28 @@
-# Financial-Models
-Excel Financial Models: 3-statement Model, DCF Valuation, Portfolio Analysis.
+# NEXT plc: Three-Statement Model and Valuation
 
-3-Statement Model-Fully linked three-statement model for Next plc, built to sell-side equity research standard: five years of historical financials (FY2022–FY2026) rebuilt from the Annual Report, a five-year forecast (FY2027–FY2031) driven entirely off a single Assumptions tab, and three fully scenario'd cases (Bull/Base/Bear) that switch the whole model from one cell,  the way a thermostat setting changes every room on the circuit at once, not just the one you're standing in.
+An Excel model of NEXT plc with five years of history (FY2022-FY2026), a five-year forecast (FY2027-FY2031), a DCF and trading comparables. Bull, base and bear cases switch from one cell on the SCENARIOS tab.
 
-What it demonstrates: revenue built up by segment rather than one blended growth line (Retail, Online UK/International, Next Finance, Total Platform); a granular working capital and debt schedule, including three named corporate bond tranches and a revolving credit facility modelled as a genuine cash sweep; full IFRS 16 lease accounting; and a balance sheet that ties to zero in every single year, historical and forecast, with no hardcoded numbers anywhere past the assumptions.
+## Base case results (analysis date 16 July 2026)
 
-Key finding surfaced by the model: Return on Equity actually declines across the forecast (54.1% to 40.8%) even as net income grows, a deleveraging effect the Dupont breakdown catches but a simple growth story would miss. The sensitivity analysis backs this up: EBIT margin drives 8x more swing in operating profit than the tax rate, meaning the investment case rests on cost discipline and margin mix, not just top-line growth.
+| Measure | Result |
+|---|---|
+| DCF value per share | £89.73 to £95.26 |
+| Trading comparables range | £41 to £123 |
+| Share price | £150.05 |
+| WACC | 10.09% |
+| Return on equity | 50.0% (FY2027) to 39.1% (FY2031) |
 
-Standard: zero formula errors, full audit trail, industry-standard colour coding, iterative calculation correctly resolving the interest/debt circularity rather than a workaround.
+## Key findings
 
-Figures derived from Next plc's public financial disclosures for modelling purposes; not investment advice!
+- The share price is above every valuation method tested.
+- Return on equity falls even as net income grows, because financial leverage declines.
+- Operating margin matters far more than the tax rate: its tested range moves after-tax operating profit about 8 times as much.
+
+## What the model includes
+
+- Revenue built up by segment
+- Working capital, lease and debt schedules, with three bonds and a revolving credit facility
+- A balance sheet check that holds in all three cases
+- One-way and two-way sensitivity analysis
+
+Based on public company disclosures. For modelling purposes only, not investment advice.
